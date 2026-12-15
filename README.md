@@ -14,5 +14,5 @@ database: postgresql
 
 ## log
 
-(12/14/26) set up project, starting out with client server architecture (kiss) and will further add more optimizations to follow production system design.
-(12/15/26) add database, convert server & db to typescript (client is javascript)
+(12/14/26) set up project, starting out with client server architecture (kiss) and will further add more optimizations to follow production system design.\
+(12/15/26) add database, convert server & db to typescript (client is javascript)\
