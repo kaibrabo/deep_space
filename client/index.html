@@ -10,18 +10,20 @@
 		/>
 		<title>DeepSpace</title>
 	</head>
-	<body >
+	<body>
 		<div class="main">
 			<nav>
-				<h1>DeepSpace</h1>
-				<button id="login">Login</button>
+				<ul>
+					<li>DeepSpace</li>
+					<li id="login">Login</li>
+				</ul>
 			</nav>
 
 			<div class="upload-container">
-				<div id="file-area">+</div>
+				<input type="file" name="file" id="file" multiple />
+				<label for="file" id="file-label">No Files</label>
 			</div>
 		</div>
 	</body>
-
 	<script src="./main.js"></script>
 </html>
