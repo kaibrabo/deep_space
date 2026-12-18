@@ -13,9 +13,3 @@ Will further add more optimizations to follow production system design.
 server: node, express, typescript\
 client: html, javascript\
 database: postgresql
-
-## log
-
-(12/14/26) set up project, starting out with client server architecture (kiss)\
-(12/15/26) convert server to typescript, client is javascript\
-(12/16/26) add landing route
