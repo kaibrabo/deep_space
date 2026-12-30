@@ -35,7 +35,13 @@ body {
 				margin: 0 auto;
 			}
 
+			#upload {
+				
+			}
+
 			#file-label {
+				width: 100%;
+				
 				tbody {
 					display: flex;
 					flex-direction: column;
